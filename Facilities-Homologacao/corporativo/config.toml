@@ -1,0 +1,32 @@
+project_id = "gpo-facilities-carteiras-hml"
+[api]
+enabled = true
+port = 16521
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+[db]
+port = 16522
+shadow_port = 16520
+major_version = 17
+[db.seed]
+enabled = false
+[studio]
+enabled = false
+[local_smtp]
+enabled = false
+[storage]
+enabled = false
+[realtime]
+enabled = false
+[analytics]
+enabled = false
+[edge_runtime]
+enabled = false
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:5193"
+enable_signup = false
+[auth.email]
+# Ativa o provedor de e-mail. O cadastro público é controlado por [auth].
+enable_signup = true
+enable_confirmations = false

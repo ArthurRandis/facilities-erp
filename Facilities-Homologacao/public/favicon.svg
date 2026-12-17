@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Grupo Pavão &amp; Oliveira</title>
+  <!-- Símbolo simplificado para leitura em abas de navegador. -->
+  <rect width="64" height="64" rx="12" fill="#fff"/>
+  <path d="m6 43 26-12 26 12-26 14Z" fill="none" stroke="#8a8a8a" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="m16 24 4-2v25l-4-2Z" fill="#8a8a8a"/>
+  <path d="m22 20 6-3v33l-6-3Z" fill="#383838"/>
+  <path d="m30 13 7-4v44l-7-3Z" fill="#a70e13"/>
+  <g fill="#fff" stroke="#8a8a8a" stroke-width="1.6" stroke-linejoin="round">
+    <path d="m37 9 7 4v37l-7 3Z"/>
+    <path d="m47 18 6 3v26l-6 3Z"/>
+    <path d="m56 24 4 2v18l-4 2Z"/>
+  </g>
+</svg>

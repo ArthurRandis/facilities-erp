@@ -1,0 +1,1 @@
+console.log('A gestão de carteiras foi centralizada no painel Usuários e acessos. Execute Abrir-Corporativo.cmd e use a conta administrativa de homologação. A ferramenta antiga não altera mais a carteira.');

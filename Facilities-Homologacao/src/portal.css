@@ -1,0 +1,78 @@
+/* Componentes específicos de administração e indicadores. */
+.login-acoes { @apply flex flex-wrap gap-3; }
+.admin-content { max-width:1600px; }
+.admin-grid { @apply grid min-w-0 items-start gap-5; grid-template-columns:minmax(230px,300px) minmax(0,1fr); }
+.admin-box { @apply p-4 sm:p-6; }
+.admin-box h2,.audit-linha strong { @apply text-lg font-semibold tracking-tight text-slate-900 dark:text-white; }
+.usuarios-lista { @apply sticky overflow-hidden; top:96px; }
+.usuarios-lista h2 { @apply mb-4 flex items-center justify-between; }
+.usuarios-lista h2 span { @apply rounded-lg bg-slate-100 px-2.5 py-1 text-xs text-slate-600 dark:bg-slate-800 dark:text-slate-300; }
+.usuario-linha { @apply flex w-full items-start gap-3 border-t border-slate-100 px-4 py-4 text-left transition hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-950/50; }
+.usuario-linha > span:nth-child(2) { @apply flex min-w-0 flex-col items-start gap-1.5; }
+.usuario-linha strong { @apply text-sm font-semibold; overflow-wrap:anywhere; }
+.usuario-linha small { @apply text-xs text-slate-500 dark:text-slate-400; overflow-wrap:anywhere; }
+.usuario-linha[aria-current] { @apply bg-brand-50 dark:bg-brand-500/15; box-shadow:inset 3px 0 0 theme('colors.brand.600'); }
+.avatar-letra { @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-xs font-bold text-brand-700 dark:bg-brand-500/15 dark:text-brand-300; }
+.admin-edicao { @apply grid min-w-0 gap-5; scroll-margin-top:96px; }
+.admin-identidade,.admin-head { @apply mb-4 flex flex-wrap items-start justify-between gap-4; }
+.admin-identidade p,.admin-head p { @apply mt-1 text-sm leading-6 text-slate-500 dark:text-slate-400; }
+.admin-identidade-campos { @apply grid items-end gap-4; grid-template-columns:minmax(0,1fr) minmax(140px,.65fr); }
+.admin-head label { flex:0 1 210px; }
+.admin-modulo { @apply mt-3 min-w-0 overflow-hidden rounded-xl border border-slate-200 dark:border-slate-700; }
+.admin-modulo-titulo { @apply flex items-center justify-between gap-3 bg-slate-50/80 px-4 py-3 dark:bg-slate-950/50; }
+.admin-modulo-titulo strong { @apply font-semibold; }
+.admin-modulo select { width:154px; max-width:100%; @apply text-sm; }
+.content .permissao-linha { @apply flex flex-row items-center justify-between gap-3 border-t border-slate-200 px-4 py-3 text-sm font-medium text-slate-800 transition hover:bg-slate-50/50 dark:border-slate-800 dark:text-slate-200 dark:hover:bg-slate-950/30; }
+.permissao-linha>span { min-width:0; overflow-wrap:anywhere; }
+.content .nivel.edit { @apply border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300; }
+.content .nivel.view { @apply border-blue-200 bg-blue-50 text-blue-800 dark:border-blue-900 dark:bg-blue-950/40 dark:text-blue-300; }
+.content .nivel.blocked { @apply text-slate-500 dark:text-slate-400; }
+.content .check-label,.check-label { @apply flex flex-row items-center gap-2 py-2.5 text-sm font-medium text-slate-700 dark:text-slate-300; }
+.check-label input { @apply h-4 w-4 shrink-0 accent-brand-600; }
+.carteira-checks { @apply grid grid-cols-2 gap-x-5 gap-y-1; }
+.carteira-checks .check-label { @apply rounded-lg px-2 transition hover:bg-slate-50 dark:hover:bg-slate-950/40; overflow-wrap:anywhere; }
+.admin-salvar { @apply sticky bottom-3 z-20 flex flex-wrap items-center justify-end gap-3 rounded-2xl border border-slate-200/80 bg-white/95 p-3 shadow-panel backdrop-blur-xl dark:border-slate-700 dark:bg-slate-900/95 sm:p-4; }
+.admin-salvar > span { @apply mr-auto text-xs text-slate-500 dark:text-slate-400; }
+.mensagem-admin { @apply mb-4 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm leading-6 shadow-panel dark:border-slate-700 dark:bg-slate-900; animation:toast-enter 180ms ease-out; }
+.mensagem-admin[role="status"] { @apply border-emerald-200 bg-emerald-50 text-emerald-800 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-300; }
+.mensagem-admin[role="alert"] { @apply border-red-200 bg-red-50 text-red-700 dark:border-red-900 dark:bg-red-950/50 dark:text-red-300; }
+.audit-linha { @apply border-b border-slate-100 px-5 py-5 transition last:border-b-0 hover:bg-slate-50/40 dark:border-slate-800 dark:hover:bg-slate-950/30 sm:px-6; }
+.audit-linha small { @apply mb-3 mt-1 block text-xs text-slate-500 dark:text-slate-400; }
+.audit-linha summary,.convite-linha summary { @apply cursor-pointer rounded-lg text-sm font-semibold text-brand-600 hover:text-brand-800 dark:text-brand-300 dark:hover:text-brand-200; }
+.audit-linha details p { @apply mt-2 text-sm; }
+.resumo-cliente { @apply mb-5 max-w-sm; }
+.resumo-grid { @apply grid grid-cols-1 gap-4 xl:grid-cols-2; }
+.resumo-bar { @apply mt-5 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-3 gap-y-2 text-sm; }
+.resumo-bar strong { @apply tabular-nums; }
+.trilho { @apply col-span-2 h-2.5 overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800; }
+.trilho i { @apply block h-full rounded-full bg-brand-500; transition:width .45s cubic-bezier(.2,.75,.3,1); animation:barra-enter .45s ease-out; transform-origin:left; }
+.trilho i.verde { @apply bg-emerald-500; }
+.trilho i.cinza { @apply bg-slate-400; }
+@keyframes barra-enter { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+.tabela-resumo { @apply mt-4 rounded-xl border border-slate-200 dark:border-slate-800; }
+.convite-abas { @apply mb-5 inline-flex max-w-full flex-wrap items-center gap-1 rounded-xl bg-slate-200/60 p-1 dark:bg-slate-950/60; }
+.convite-abas button { @apply min-h-10 rounded-lg px-4 py-2 text-sm font-semibold text-slate-500 transition hover:text-slate-900 dark:text-slate-400 dark:hover:text-white; }
+.convite-abas button[aria-pressed="true"] { @apply bg-white text-brand-700 shadow-sm dark:bg-slate-800 dark:text-brand-300; }
+.convite-abas span { @apply ml-1 text-xs; }
+.convite-acoes { @apply flex flex-wrap items-center gap-2; }
+.convite-link { @apply mb-5; }
+.convite-link input { flex:1; min-width:180px; width:100%; }
+.convite-link > p { @apply mt-3 text-sm text-slate-500 dark:text-slate-400; }
+.convite-linha { @apply flex items-start justify-between gap-4 border-t border-slate-200 py-4 dark:border-slate-800; }
+.convite-linha small { @apply mt-1 block text-xs text-slate-500 dark:text-slate-400; overflow-wrap:anywhere; }
+.convite-linha summary { @apply mt-2; }
+.convite-linha details p { @apply mt-1.5 text-xs text-slate-500 dark:text-slate-400; }
+@media(max-width:1199px) {
+  .admin-grid { grid-template-columns:1fr; }
+  .usuarios-lista { position:static; }
+}
+@media(max-width:720px) {
+  .admin-box { padding:16px; }
+  .admin-head label { flex:1 1 100%; }
+  .admin-identidade-campos,.carteira-checks { grid-template-columns:1fr; }
+  .admin-modulo select { width:126px; flex-shrink:0; }
+  .content .permissao-linha { padding:10px 12px; }
+  .admin-salvar > span { flex-basis:100%; }
+  .convite-linha { flex-direction:column; }
+  .convite-link input { min-width:0; flex-basis:100%; }
+}
